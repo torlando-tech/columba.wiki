@@ -42,4 +42,6 @@ Group Trackers (called "Telemetry Collectors" in Sideband) are an advanced featu
 
 To send your location to a Group Tracker, enable the Share With Group toggle in the Location Sharing card in Settings, and select a Group Host from your contacts. You may also select a time interval to send location updates, or immediately send an update with the "Send Now" button. Additionally, when you have enabled sharing with a Group Tracker, an additional button will be displayed on the map to the left of "Stop Sharing" to immediately send your location to the group tracker. 
 
+### Hosting a Group
+
 Columba may also act as a Group Tracker itself. Enable this with the "Host Group" toggle in the Location Sharing card in settings. Additionally, you must select contacts who are allowed to request group telemetry from you. When acting as a Group Host, an additional button will appear on the Map screen, to the left of the "Share Location" / "Stop Sharing" button, to immediately request location from all group members. 
